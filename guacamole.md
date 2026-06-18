@@ -2,8 +2,9 @@
 # Guacamole
 
 ## Ingredients
-* avocado
-* lime
-* salt
-## Instructions 
+* Avocado
+* Lime
+* Salt
 
+## Instructions 
+* Chop the avocado.
